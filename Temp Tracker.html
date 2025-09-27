@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temp Tracker</title>
+    <link rel="stylesheet" href="./estilo.css">
+    
+</head>
+<body>
+    
+    <div class="Contenedor">
+        <div class="Buscador">
+            <input type="text" 
+            placeholder="Ingresa el nombre de la ciudad" 
+            spellcheck="false"
+            id="Input-ciudad">
+            <button onclick="obtenerClima()">
+                <div class="btn-buscar">
+                    <img src="./Imagenes/BUSCAR2.webp"/>
+                </div>
+            </button>
+        </div>
+        <div class="Clima-info" id="Clima-contenedor">
+            <p class="Clima-texto">Soleado</p>
+            <img src="./imagenes/soleado.png" class="Clima-icono">
+            <h1 class="Temp"> 25°C </h1>
+            <h2 class="Ciudad"> Huancayo </h2>
+            <div class="Detalles">
+                <div class="col">
+                    <img src="./Imagenes/humedad.png"/>
+                    <div>
+                    <p class="Humedad"> 60% </p>
+                    <P>Humedad</P>
+                    </div>
+                </div>
+                <div class="col">
+                    <img src="./Imagenes/viento.png"/>
+                    <div>
+                        <p class="Viento"> 10 km/h </p>
+                        <p>Viento</p>
+                    </div>    
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="./testeo.js"></script>
+</body>
+</html>
